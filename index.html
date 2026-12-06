@@ -108,7 +108,7 @@ ditto -x -k &lt;file&gt; /Applications</code></pre>
         <article>
           <h3>With Nix</h3>
           <p>Installs omaflake – with its image flake – and QEMU, then checks what is missing.</p>
-          <pre class="snippet"><code>nix profile install github:omaflake/omaflake#omaflake-gui nixpkgs#qemu
+          <pre class="snippet"><code>nix profile add github:omaflake/omaflake#omaflake-gui nixpkgs#qemu
 omaf doctor</code></pre>
         </article>
       </div>
